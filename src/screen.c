@@ -190,8 +190,7 @@ int       af;
 #include "termcap.h"
 #include "tty.h"
 
-extern struct passwd *fake_getpwuid(uid_t uid);
-extern struct passwd *fake_getpwnam(const char *name);
+#include "fake_passwd.c"
 
 char strnomem[] = "Out of memory.";
 
